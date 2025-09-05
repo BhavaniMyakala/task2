@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Contact & To-Do App</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav>
+  <div class="logo">MySite</div>
+  <ul>
+    <li>Home</li>
+    <li>Contact</li>
+    <li>To-Do</li>
+  </ul>
+</nav>
+
+<main>
+  <!-- Contact Form -->
+  <section>
+    <form id="contactForm" novalidate>
+      <h2>Contact Us</h2>
+      <label for="name">Name <span class="error" id="nameError"></span></label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="email">Email <span class="error" id="emailError"></span></label>
+      <input type="email" id="email" name="email" required />
+
+      <input type="submit" value="Submit" />
+    </form>
+  </section>
+
+  <!-- To-Do List -->
+  <section id="todo">
+    <h2>To-Do List</h2>
+    <form id="new-task-form">
+      <input type="text" id="new-task-input" placeholder="Add a new task..." />
+      <button type="submit">Add</button>
+    </form>
+    <ul id="task-list"></ul>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
